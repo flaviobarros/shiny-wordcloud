@@ -1,3 +1,5 @@
+
+
 [![Build Status](https://travis-ci.org/flaviobarros/shiny-wordcloud.svg?branch=master)](https://travis-ci.org/flaviobarros/shiny-wordcloud)
 [![DOI](https://zenodo.org/badge/34694294.svg)](https://zenodo.org/badge/latestdoi/34694294)
 [![](https://images.microbadger.com/badges/image/flaviobarros/shiny-wordcloud.svg)](https://microbadger.com/images/flaviobarros/shiny-wordcloud "Get your own image badge on microbadger.com")
@@ -20,7 +22,7 @@ To run this Shiny App on your computer:
 docker run --rm -p 80:80 flaviobarros/shiny-wordcloud
 ```
 
-and it will avaliable at http://127.0.0.1/ or http://localhost
+and it will be available at http://127.0.0.1/ or http://localhost
 
 You can run the container at other ports. It can happen that there is some service running at PORT 80, as Apache ou Nginx.
 To run the app at PORT 3838 for example, you can use:
